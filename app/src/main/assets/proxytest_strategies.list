@@ -1,3 +1,6 @@
+-s1 -o1 -Ar -o1 -At -f-1 -r1+s -As
+-Ku -a1 -An -o1 -At,r,s -d1
+-f-1 -t4 -o1 -o25+s -At,r,s
 -s3:5:2+sm -f-200 -Qr -a1 -At,r,s,c -d1 -s4+sm -s8+sm -d10:3:4+sm -a1 -At,r,s,c -o2 -f-30 -At,r,s,c -Mh -r6+s -s2:7:2+sm -s16:6:3+sm -f-250 -a1 -At,r,s,c -s3+sm -s6+sm -s7+sm -q30+sm -a1
 -d1 -d3:5:3+s -r1+s -a1
 -q2 -s4 -s3+s -r3+s -s5+s -s6+s -s7+s -s9+s -Mh,d,r -a1 -At,r,s,c -s2+s -r2+s -d4+s -d5+s -s6+s -s7+s -d8+s -a1
